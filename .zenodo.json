@@ -1,0 +1,27 @@
+{
+  "title": "PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps",
+  "upload_type": "software",
+  "description": "<p>PyTwinPeaks identifies tunnel voids in the signal-to-noise field of flat-sky weak-lensing convergence maps. It measures angular radii using circular regions, records coverage and selection cuts, and computes abundances and stacked tangential shear. The release includes a single-map tutorial, a batch notebook, parameter tables and reproducibility checks for LCDM lightcone 00.</p><p>Please cite this software version and the method paper by Maggiore, Contarini, Giocoli and Moscardini (2025), A&amp;A 701, A55. The MIT licence covers the software and its documentation. It excludes the DUSTGRAIN-pathfinder example FITS and grants no rights to redistribute simulation data. Rights in the simulation data remain with their respective holders.</p>",
+  "creators": [
+    {
+      "name": "Maggiore, Leonardo"
+    }
+  ],
+  "keywords": [
+    "weak gravitational lensing",
+    "cosmic voids",
+    "cosmology",
+    "Python"
+  ],
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://doi.org/10.1051/0004-6361/202554968",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "language": "eng",
+  "license": "mit"
+}

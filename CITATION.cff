@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use PyTwinPeaks, please cite this software version and the associated method paper by Maggiore et al. (2025)."
+title: "PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps"
+type: software
+license: MIT
+authors:
+  - family-names: Maggiore
+    given-names: Leonardo
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/LeonardoMaggiore/PyTwinPeaks"
+url: "https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v1.0.0"
+abstract: "PyTwinPeaks identifies tunnel voids in flat-sky weak-lensing convergence maps. It measures angular radii, abundances, coverage and stacked tangential shear."
+keywords:
+  - weak gravitational lensing
+  - cosmic voids
+  - cosmology
+  - Python
+references:
+  - type: article
+    authors:
+      - family-names: Maggiore
+        given-names: Leonardo
+      - family-names: Contarini
+        given-names: Sofia
+      - family-names: Giocoli
+        given-names: Carlo
+      - family-names: Moscardini
+        given-names: Lauro
+    title: "Weak-lensing tunnel voids in simulated light cones: A new pipeline to investigate modified gravity and massive neutrinos signatures"
+    journal: "Astronomy & Astrophysics"
+    volume: 701
+    year: 2025
+    doi: "10.1051/0004-6361/202554968"

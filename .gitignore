@@ -1,29 +1,28 @@
-# Python cache
+# Python and Jupyter
 __pycache__/
-*.pyc
-*.pyo
-
-# Notebook checkpoints
+*.py[cod]
 .ipynb_checkpoints/
-
-# Output temporanei
-outputs/
-*.pdf
-*.png
-
-# Ambiente virtuale
-.venv/
-env/
-venv/
-
-# File di sistema
-.DS_Store
-
-# Build artifacts
+notebooks/*.json
+notebooks/*.ipynb
+!notebooks/Tunnel_void_finder.ipynb
+!notebooks/All_maps.ipynb
+.pytest_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
 build/
 dist/
-*.egg-info/
+.venv/
+venv/
+env/
 
-# Config locali
+# Results and other input maps are local to the analysis.
+outputs/
+comparisons/
+*.fits
+*.fits.gz
+!data/LCDM/00/2_kappaBApp.fits
+*.pdf
 *.log
 *.swp
+.DS_Store
