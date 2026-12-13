@@ -17,7 +17,7 @@
 
 ### Attribution
 
-- Release the software under the MIT licence, excluding the DUSTGRAIN-pathfinder FITS. Include software and paper references in the GitHub and Zenodo metadata.
+- Release the software under the MIT licence, excluding the DUSTGRAIN-pathfinder FITS from [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465). Include software and paper references in the GitHub and Zenodo metadata.
 
 ### Migration
 

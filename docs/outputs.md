@@ -4,6 +4,8 @@
 
 ## Example after running both notebooks
 
+Both runs use the same DUSTGRAIN-pathfinder convergence map from [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465).
+
 ```text
 outputs/
 ├── _manifests/

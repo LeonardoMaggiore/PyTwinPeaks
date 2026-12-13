@@ -6,7 +6,7 @@
 
 Use a two-dimensional, dimensionless flat-sky convergence image in the primary HDU. The header must give `REDSHIFTSOURCE` and either `PHYSICALSIZE` in degrees or both `PHYSICALSIZEY` and `PHYSICALSIZEX` in degrees. Astropy accepts the corresponding `HIERARCH` keywords. The order for rectangular geometry is always `(y, x)`. Input files are read-only during analysis.
 
-The example is `data/LCDM/00/2_kappaBApp.fits`. It has 2048 × 2048 pixels across 5 × 5 degrees. The header gives $z_s=1.00094343049$. A rounded value appears in the output path. The full value remains in the configuration.
+The example `data/LCDM/00/2_kappaBApp.fits` is a DUSTGRAIN-pathfinder convergence map from [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465). It has 2048 × 2048 pixels across 5 × 5 degrees. The header gives $z_s=1.00094343049$. A rounded value appears in the output path. The full value remains in the configuration.
 
 ## `FinderConfig`
 

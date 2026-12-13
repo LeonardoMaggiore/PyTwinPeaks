@@ -10,7 +10,7 @@ PyTwinPeaks finds extended underdensities in the signal-to-noise field of a conv
 
 ![Same LC00 field in the original and revised finder. The two catalogues contain 85 and 79 tunnels. The scatter plot compares radii at 79 shared centres.](docs/figures/lc00-comparison.png)
 
-The two maps use the **same input, shape-noise realisation and smoothing**. The circles are the final catalogues. For the 79 shared centres, the median fractional change in radius is +14.37%. This is a regression example for one field. The comparison and its limitations are described [here](docs/reproducibility.md).
+Both catalogues use the **same convergence map, shape-noise realisation and smoothing**. The map comes from the DUSTGRAIN-pathfinder simulations described by [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465). The circles are the final catalogues. For the 79 shared centres, the median fractional change in radius is +14.37%. This is a regression example for one field. The comparison and its limitations are described [here](docs/reproducibility.md).
 
 ## Quick start
 
@@ -111,7 +111,7 @@ The second command also runs both LC00 cases and checks that each can be resumed
 
 The [MIT licence](LICENSE) covers the PyTwinPeaks source code, notebooks and accompanying documentation. Keep the copyright and permission notices with copies or substantial portions of the software.
 
-**The DUSTGRAIN-pathfinder FITS file is excluded from the MIT licence.** No permission to redistribute the simulation data is granted by this software release. See the [map provenance and usage information](data/README.md).
+**The DUSTGRAIN-pathfinder FITS file is excluded from the MIT licence.** If you use this map, please acknowledge the simulation team and cite [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465). No permission to redistribute the simulation data is granted by this software release. See the [map provenance and usage information](data/README.md).
 
 ## Citation
 
@@ -119,6 +119,7 @@ If you use PyTwinPeaks in your research, please cite both the software version a
 
 - **Software** — Maggiore, L. (2026). *PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps* (v1.0.0). Zenodo. [DOI 10.5281/zenodo.25162135](https://doi.org/10.5281/zenodo.25162135).
 - **Method** — Maggiore, L., Contarini, S., Giocoli, C. & Moscardini, L. (2025). *Astronomy & Astrophysics*, 701, A55. [DOI 10.1051/0004-6361/202554968](https://doi.org/10.1051/0004-6361/202554968) · [arXiv:2504.02041](https://arxiv.org/abs/2504.02041).
+- **Simulations and weak-lensing maps** (if used) — Giocoli, C., Baldi, M. & Moscardini, L. (2018). *Weak lensing light-cones in modified gravity simulations with and without massive neutrinos*. MNRAS, 481, 2813–2828. [DOI 10.1093/mnras/sty2465](https://doi.org/10.1093/mnras/sty2465) · [arXiv:1806.04681](https://arxiv.org/abs/1806.04681).
 
 Use [CITATION.cff](CITATION.cff) for the release citation. The [project DOI 10.5281/zenodo.25162134](https://doi.org/10.5281/zenodo.25162134) covers all versions and resolves to the latest one.
 

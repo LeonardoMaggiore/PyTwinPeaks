@@ -4,7 +4,7 @@
 
 ## Reference input
 
-The example uses the existing DUSTGRAIN-pathfinder LCDM convergence map `data/LCDM/00/2_kappaBApp.fits`. The SHA-256 of the input is
+The example uses the DUSTGRAIN-pathfinder LCDM convergence map `data/LCDM/00/2_kappaBApp.fits`. See [Giocoli, Baldi & Moscardini (2018)](https://doi.org/10.1093/mnras/sty2465) for the simulations and map construction. The SHA-256 of the input is
 
 ```text
 cdb1f27e98d21508a2ef3312c6af8c3ae3a7dd184dfa014c36079ddcb49268df

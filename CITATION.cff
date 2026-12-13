@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use PyTwinPeaks, please cite this software version and the associated method paper by Maggiore et al. (2025)."
+message: "If you use PyTwinPeaks, please cite this software version and the associated method paper by Maggiore et al. (2025). If you use the DUSTGRAIN-pathfinder example map, please also cite Giocoli, Baldi and Moscardini (2018)."
 title: "PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps"
 type: software
 license: MIT
@@ -33,3 +33,19 @@ references:
     volume: 701
     year: 2025
     doi: "10.1051/0004-6361/202554968"
+  - type: article
+    authors:
+      - family-names: Giocoli
+        given-names: Carlo
+      - family-names: Baldi
+        given-names: Marco
+      - family-names: Moscardini
+        given-names: Lauro
+    title: "Weak lensing light-cones in modified gravity simulations with and without massive neutrinos"
+    journal: "Monthly Notices of the Royal Astronomical Society"
+    volume: 481
+    issue: 2
+    start: 2813
+    end: 2828
+    year: 2018
+    doi: "10.1093/mnras/sty2465"

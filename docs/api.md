@@ -4,7 +4,7 @@
 
 Import the library with `from pyTwinPeaks import Finder_functions as mystery`. The high-level drivers manage the run directory. The low-level routines operate on a **fresh working directory** and write intermediate files directly into it. The driver collects map tables in `txt_map/` only after the measurements are complete.
 
-Unless stated otherwise, angles are in arcmin and two-axis quantities use `(y, x)`. The examples use the LCDM LC00 field.
+Unless stated otherwise, angles are in arcmin and two-axis quantities use `(y, x)`. The examples use LCDM lightcone 00 from the DUSTGRAIN-pathfinder simulations described by [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465).
 
 
 

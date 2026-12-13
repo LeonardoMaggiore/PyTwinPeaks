@@ -4,6 +4,8 @@
 
 ## 1. Prepare the convergence and detection fields
 
+The [example convergence map](../data/README.md) comes from DUSTGRAIN-pathfinder. See [Giocoli et al. (2018)](https://doi.org/10.1093/mnras/sty2465) for the simulations and map construction, and [Maggiore et al. (2025)](https://doi.org/10.1051/0004-6361/202554968) for the tunnel analysis.
+
 For a simulated field, define $A_\mathrm{pix}$ as the angular pixel area in arcmin², $n_\mathrm{gal}$ as the source density in arcmin⁻², and $\sigma_\epsilon$ as the intrinsic ellipticity dispersion. Draw an independent Gaussian value for the galaxy shape noise (GSN) in each pixel with variance
 
 $$
