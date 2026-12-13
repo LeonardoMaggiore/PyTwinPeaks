@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyTwinPeaks"
+dynamic = ["version"]
+description = "Identify tunnel voids and measure stacked tangential shear in flat-sky weak-lensing maps"
+authors = [{ name = "Leonardo Maggiore" }]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.24,<3",
+  "scipy>=1.11,<2",
+  "matplotlib>=3.7,<4",
+  "scikit-image>=0.20,<1",
+  "astropy>=5.3,<9",
+]
+
+[project.optional-dependencies]
+notebooks = ["jupyterlab>=4", "ipykernel>=6", "ipython>=8", "pypdfium2>=4", "matplotlib-inline>=0.1.7"]
+
+[project.urls]
+Repository = "https://github.com/LeonardoMaggiore/PyTwinPeaks"
+Documentation = "https://github.com/LeonardoMaggiore/PyTwinPeaks#readme"
+Issues = "https://github.com/LeonardoMaggiore/PyTwinPeaks/issues"
+Paper = "https://doi.org/10.1051/0004-6361/202554968"
+
+[tool.setuptools]
+packages = ["pyTwinPeaks"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pyTwinPeaks.__version__" }
+
+[tool.ruff]
+line-length = 105
+target-version = "py311"

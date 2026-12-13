@@ -1,0 +1,28 @@
+{
+  "derived": {
+    "txt_map/PDF.txt": "e45f8e67fe7b15aebb02b55c0340f20d64eba3259a4d4978a2deabfa4918c260",
+    "txt_map/Pl.txt": "8b68d92d20456b058bb432055d64a662d1ab86dbb0b0fee877db9169dca87081",
+    "txt_map/VSF.txt": "339ca93ca83b6f6629c464e7ce147fb6dc86f8d100913259ce58c2a40e057d20",
+    "txt_map/corr_mat_00.txt": "5a904524e5463eb406917f1fdb235944dfc69104ad3f125425960b5fbd5c54b4",
+    "txt_map/cov_mat_00.txt": "a687e6036d591ef2685f8cba28d3d9c37c7668a271434664c822d7298a0d337f",
+    "txt_map/cov_mean_00.txt": "5a704fb1b9ecea77fb3825a22b32c48cea99166f73efe3b3062a339fbee89806",
+    "txt_map/map_00_mean_shear.dat": "6ca9adde25ea4ea7288ba3ec67888c64bcceddf0b37074930029dd4d90075b41",
+    "txt_map/map_shear_profiles": "1b6229f9a2b42dbcd81656b77fe4d07f0091e8aa354781d71bcd1e0674025eda",
+    "txt_map/profile_coverage_00.txt": "d4e3ecd4b112747b86ae6567b38b78aa8c84b55bfd2b3872d98a20e1665fcc8f",
+    "txt_map/voids_diagnostics.txt": "9b1d64141f824ba2c8f1b91bd4712b2181c64b5a06bafc5b8748fb6507e2c390",
+    "txt_map/voids_radii.txt": "4ff039bb597a559e39f03fb048016c1551bd8bf866a59ad5bc3acd2363d33f8e"
+  },
+  "direct": {
+    "txt_map/PDF.txt": "a72f8a790a9462e674d312b34f60be020d6b08687bf247e7015ac4e80a014ef8",
+    "txt_map/Pl.txt": "7c0757357ab08f7fc3affb8bfba116149dd4b5de2bec620a24af68e1cd22cdea",
+    "txt_map/VSF.txt": "ff15feff948fad65167658769ddf09671ddee4dda483aac2d3ed4e3b31a4c217",
+    "txt_map/corr_mat_00.txt": "a925a065d400b79abdccb8c6986c7ec25ee0011df3d05923efaf87c8f4c6ad8b",
+    "txt_map/cov_mat_00.txt": "7b4c5f01c03634193f892e23cb09d7cc763d5312f71c494b230f6c18c179d244",
+    "txt_map/cov_mean_00.txt": "37783ab585db083207e63177ec9cea5aee91976295c0549d15d6e07a4be33886",
+    "txt_map/map_00_mean_shear.dat": "66de6120a589b675ff39deec669bd4c9aa4c063ead11a56cff541cf89da78369",
+    "txt_map/map_shear_profiles": "7a6996f1839efc6afc55766631bc70c1148c1d9d01e3862a0020ed6ee9b5a6fb",
+    "txt_map/profile_coverage_00.txt": "a8c5ef5ce84e0dfd0fc6dc052ad01a2327c0a9291eb45f4bd02d4ea83799f7f4",
+    "txt_map/voids_diagnostics.txt": "e3f173f4f2bbabd0051572cc20d46b3e2e4f90cdd0a8bc09a6cb7e9dfbeed518",
+    "txt_map/voids_radii.txt": "210814c620fd83db78b864e0f852f79ae2346d4a5c5f539afc5987e5e07281f7"
+  }
+}
