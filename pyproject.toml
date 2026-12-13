@@ -8,6 +8,8 @@ dynamic = ["version"]
 description = "Identify tunnel voids and measure stacked tangential shear in flat-sky weak-lensing maps"
 authors = [{ name = "Leonardo Maggiore" }]
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
   "numpy>=1.24,<3",

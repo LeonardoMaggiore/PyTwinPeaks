@@ -15,6 +15,10 @@
 - Separate the GSN draw and the bootstrap. Record both seeds, the exact input, the configuration and checksums. Verify a completed directory before reuse.
 - Replace the former notebook-specific path setup with a portable package and relative output paths. Plotting uses Matplotlib without requiring a system TeX installation.
 
+### Attribution
+
+- Release the software under the MIT licence, excluding the DUSTGRAIN-pathfinder FITS. Include software and paper references in the GitHub and Zenodo metadata.
+
 ### Migration
 
 The import `from pyTwinPeaks import Finder_functions as mystery` is unchanged. The notebooks now use the high-level drivers. Legacy routines for copying and deleting files and the old aggregate plotting helpers are outside the supported API. Low-level radius measurements now require an explicit smoothing scale. Map-level tables are in `txt_map/`. Use the [output guide](docs/outputs.md) when adapting a reader.

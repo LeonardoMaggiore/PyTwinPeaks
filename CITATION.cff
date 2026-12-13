@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use PyTwinPeaks, please cite this software version and the associated method paper by Maggiore et al. (2025)."
 title: "PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps"
 type: software
+license: MIT
 authors:
   - family-names: Maggiore
     given-names: Leonardo

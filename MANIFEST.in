@@ -1,4 +1,4 @@
-include CITATION.cff CHANGELOG.md requirements.txt
+include LICENSE .zenodo.json CITATION.cff CHANGELOG.md requirements.txt
 include notebooks/All_maps.ipynb notebooks/Tunnel_void_finder.ipynb
 include docs/api.md docs/methodology.md docs/parameters.md docs/outputs.md docs/reproducibility.md
 include docs/figures/lc00-comparison.png

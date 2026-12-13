@@ -105,6 +105,12 @@ PYTWINPEAKS_FULL=1 python -m unittest discover -s tests -v
 
 The second command also runs both LC00 cases and checks that each can be resumed. See the [numerical checks](docs/reproducibility.md) for the reference environment and optional file hashes.
 
+## Licence and example data
+
+The [MIT licence](LICENSE) covers the PyTwinPeaks source code, notebooks and accompanying documentation. Keep the copyright and permission notices with copies or substantial portions of the software.
+
+**The DUSTGRAIN-pathfinder FITS file is excluded from the MIT licence.** No permission to redistribute the simulation data is granted by this software release. See the [map provenance and usage information](data/README.md).
+
 ## Citation
 
 If you use PyTwinPeaks, please cite **Leonardo Maggiore, PyTwinPeaks, v1.0.0** ([software release](https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v1.0.0)) and the method paper by **Maggiore, Contarini, Giocoli & Moscardini (2025)**, [A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968) · [arXiv:2504.02041](https://arxiv.org/abs/2504.02041). The [citation file](CITATION.cff) describes the software and references the article.

@@ -62,7 +62,7 @@ $$
                \langle\kappa_\mathrm{final}\rangle_{\mathrm{shell}\ b}.
 $$
 
-The first term includes valid pixels up to the shell **centre**. The second uses all valid pixels in the annulus. Each tunnel has its own physical radius. The default common grid has 32 equally spaced shells from 0 to $5R_\mathrm{v}$. A tunnel with a partially covered outer shell can contribute. Check the coverage file before interpreting the outskirts. An empty shell yields an undefined measurement. The stack requires complete finite profiles.
+The first term includes valid pixels up to the shell **centre**. The second uses all valid pixels in the annulus. Each tunnel has its own angular radius. The default common grid has 32 equally spaced shells from 0 to $5R_\mathrm{v}$. A tunnel with a partially covered outer shell can contribute. Check the coverage file before interpreting the outskirts. An empty shell yields an undefined measurement. The stack requires complete finite profiles.
 
 The main stack is the arithmetic mean of the individual profiles, reconstructed from the saved convergence columns. The weighted estimates are diagnostics. Selecting centres and measuring shear on the same noisy field can produce a conditional GSN component. A deep minimum alone does not quantify the cosmological information.
 
