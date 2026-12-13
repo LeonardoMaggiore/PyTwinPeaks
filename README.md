@@ -2,6 +2,8 @@
 
 **A tunnel void finder for flat-sky weak-lensing convergence maps.**
 
+[**v1.0.0**](https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v1.0.0) · [Zenodo DOI 10.5281/zenodo.25162135](https://doi.org/10.5281/zenodo.25162135)
+
 PyTwinPeaks finds extended underdensities in the signal-to-noise field of a convergence map. It measures their angular radii and stacks the tangential shear around the selected centres. Start with one simulated lightcone, inspect why individual candidates survive, then repeat the measurement over an explicit list of FITS files.
 
 [Quick start](#quick-start) · [API reference](docs/api.md) · [Parameters](docs/parameters.md) · [Method](docs/methodology.md) · [Outputs](docs/outputs.md) · [Reproducibility](docs/reproducibility.md) · [Changes](CHANGELOG.md)
@@ -113,6 +115,11 @@ The [MIT licence](LICENSE) covers the PyTwinPeaks source code, notebooks and acc
 
 ## Citation
 
-If you use PyTwinPeaks, please cite **Leonardo Maggiore, PyTwinPeaks, v1.0.0** ([software release](https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v1.0.0)) and the method paper by **Maggiore, Contarini, Giocoli & Moscardini (2025)**, [A&A 701, A55](https://doi.org/10.1051/0004-6361/202554968) · [arXiv:2504.02041](https://arxiv.org/abs/2504.02041). The [citation file](CITATION.cff) describes the software and references the article.
+If you use PyTwinPeaks in your research, please cite both the software version and the method paper.
+
+- **Software** — Maggiore, L. (2026). *PyTwinPeaks: a tunnel void finder for flat-sky weak-lensing convergence maps* (v1.0.0). Zenodo. [DOI 10.5281/zenodo.25162135](https://doi.org/10.5281/zenodo.25162135).
+- **Method** — Maggiore, L., Contarini, S., Giocoli, C. & Moscardini, L. (2025). *Astronomy & Astrophysics*, 701, A55. [DOI 10.1051/0004-6361/202554968](https://doi.org/10.1051/0004-6361/202554968) · [arXiv:2504.02041](https://arxiv.org/abs/2504.02041).
+
+Use [CITATION.cff](CITATION.cff) for the release citation. The [project DOI 10.5281/zenodo.25162134](https://doi.org/10.5281/zenodo.25162134) covers all versions and resolves to the latest one.
 
 The [original implementation](https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v0.1.0) remains available. Please report the version and the GSN strategy when comparing results.

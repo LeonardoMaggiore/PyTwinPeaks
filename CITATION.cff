@@ -7,6 +7,7 @@ authors:
   - family-names: Maggiore
     given-names: Leonardo
 version: "1.0.0"
+doi: "10.5281/zenodo.25162135"
 date-released: "2026-12-13"
 repository-code: "https://github.com/LeonardoMaggiore/PyTwinPeaks"
 url: "https://github.com/LeonardoMaggiore/PyTwinPeaks/releases/tag/v1.0.0"
